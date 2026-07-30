@@ -22,7 +22,7 @@ import styles from "./desktop-experience.module.css";
 const logoPath = "/brand/khalid-bamarouf-logo-transparent.png";
 const studioHeaderMarkPath = "/brand/bamarouf-studio-header.png";
 const studioFooterMarkPath = "/brand/bamarouf-studio-footer.png";
-const brandName = "Khalid Bamarouf";
+const brandName = "Khaled Bamarouf";
 type TextDirection = "ltr" | "rtl";
 type RevealAxis = "x" | "y";
 

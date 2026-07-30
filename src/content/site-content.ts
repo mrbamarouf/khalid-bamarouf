@@ -154,9 +154,9 @@ export const siteContent: Record<Locale, SiteContent> = {
     locale: "en",
     direction: "ltr",
     brand: {
-      name: "Khalid Bamarouf",
+      name: "Khaled Bamarouf",
       role: "AI Automation Engineer & Builder",
-      logoAlt: "Khalid Bamarouf gold monogram",
+      logoAlt: "Khaled Bamarouf gold monogram",
     },
     nav: [
       { label: "Expertise", href: "#expertise" },
@@ -185,7 +185,7 @@ export const siteContent: Record<Locale, SiteContent> = {
       structure: "Structure",
     },
     hero: {
-      eyebrow: "Khalid Bamarouf",
+      eyebrow: "Khaled Bamarouf",
       title: "AI Automation Engineer & Builder",
       lead:
         "AI automations that solve the problems you have right now and make things run better. I build custom AI apps and automations shaped around how you actually work. From fixing a broken daily workflow to shipping a full product powered by AI, the goal is simple: your current issues, solved by AI, in a way that fits your preferences.",
@@ -406,7 +406,7 @@ export const siteContent: Record<Locale, SiteContent> = {
       lead:
         "Bring the workflow, handoff, tool, or product problem that needs to run better. The conversation starts with what is happening now and what AI should solve.",
       email: "kbamarouf@gmail.com",
-      subject: "AI automation conversation with Khalid Bamarouf",
+      subject: "AI automation conversation with Khaled Bamarouf",
       whatsappLabel: "WhatsApp",
       emailLabel: "Email",
       button: "Start a conversation",
@@ -433,9 +433,9 @@ export const siteContent: Record<Locale, SiteContent> = {
     locale: "ar",
     direction: "rtl",
     brand: {
-      name: "Khalid Bamarouf",
+      name: "Khaled Bamarouf",
       role: "مهندس أتمتة بالذكاء الاصطناعي وبانٍ للحلول",
-      logoAlt: "شعار Khalid Bamarouf الذهبي",
+      logoAlt: "شعار Khaled Bamarouf الذهبي",
     },
     nav: [
       { label: "الخبرات", href: "#expertise" },
@@ -464,7 +464,7 @@ export const siteContent: Record<Locale, SiteContent> = {
       structure: "البنية",
     },
     hero: {
-      eyebrow: "Khalid Bamarouf",
+      eyebrow: "Khaled Bamarouf",
       title: "مهندس أتمتة بالذكاء الاصطناعي وبانٍ للحلول",
       lead:
         "أتمتة بالذكاء الاصطناعي تحل المشكلات التي تواجهها الآن وتجعل العمل يسير بصورة أفضل. أبني تطبيقات وأتمتات ذكاء اصطناعي مخصصة حسب طريقة عملك الفعلية. من إصلاح مسار يومي متعطل إلى إطلاق منتج كامل مدعوم بالذكاء الاصطناعي، الهدف بسيط: مشكلاتك الحالية محلولة بالذكاء الاصطناعي، بطريقة تناسب تفضيلاتك.",
@@ -681,7 +681,7 @@ export const siteContent: Record<Locale, SiteContent> = {
       lead:
         "اجلب مشكلة مسار العمل، أو التسليم، أو الأداة، أو المنتج التي تحتاج أن تعمل بصورة أفضل. تبدأ المحادثة مما يحدث الآن وما يجب أن يحله الذكاء الاصطناعي.",
       email: "kbamarouf@gmail.com",
-      subject: "محادثة أتمتة ذكاء اصطناعي مع Khalid Bamarouf",
+      subject: "محادثة أتمتة ذكاء اصطناعي مع Khaled Bamarouf",
       whatsappLabel: "واتساب",
       emailLabel: "البريد الإلكتروني",
       button: "ابدأ المحادثة",

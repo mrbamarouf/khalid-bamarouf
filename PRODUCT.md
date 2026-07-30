@@ -6,13 +6,13 @@ brand
 
 ## Audience
 
-The primary audience is business and technical decision-makers evaluating Khalid Bamarouf for AI automation work: custom AI apps, AI agents, workflow automation, backend engineering, cloud infrastructure, API design, integration, and supporting enterprise architecture.
+The primary audience is business and technical decision-makers evaluating Khaled Bamarouf for AI automation work: custom AI apps, AI agents, workflow automation, backend engineering, cloud infrastructure, API design, integration, and supporting enterprise architecture.
 
-Visitors should feel that Khalid can solve the problems they are facing right now with AI automation that fits their workflow, tools, and preferences. The experience must be quiet, serious, and conversion-focused without becoming a generic consultancy page.
+Visitors should feel that Khaled can solve the problems they are facing right now with AI automation that fits their workflow, tools, and preferences. The experience must be quiet, serious, and conversion-focused without becoming a generic consultancy page.
 
 ## Purpose
 
-The experience positions Khalid as an AI Automation Engineer & Builder who can clarify, design, build, integrate, and evolve custom AI automations. It must help a serious client think: this is the person to call when current work is too slow, manual, fragmented, or hard to operate.
+The experience positions Khaled as an AI Automation Engineer & Builder who can clarify, design, build, integrate, and evolve custom AI automations. It must help a serious client think: this is the person to call when current work is too slow, manual, fragmented, or hard to operate.
 
 The page presents capabilities, operating principles, an anonymized system study, and a direct conversation path. The study communicates method and judgment while keeping sensitive work appropriately abstract.
 

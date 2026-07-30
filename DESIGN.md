@@ -41,7 +41,7 @@ Avoid a repeated card-grid formula. The page is a sequence of chapters:
 - Capabilities: structured capability matrix.
 - Approach: phase rail over infrastructure.
 - Studies: architectural exhibition with selectable system studies.
-- Why Khalid: clear principles.
+- Why Khaled: clear principles.
 - Insights: concise operating notes.
 - Contact: the strongest final emotional moment.
 

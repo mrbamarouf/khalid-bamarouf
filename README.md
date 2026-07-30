@@ -1,6 +1,6 @@
-# Khalid Bamarouf AI Automation Experience
+# Khaled Bamarouf AI Automation Experience
 
-A desktop-led digital experience for Khalid Bamarouf, positioned around AI automation, custom AI apps, agents, backend engineering, cloud infrastructure, APIs, and integration.
+A desktop-led digital experience for Khaled Bamarouf, positioned around AI automation, custom AI apps, agents, backend engineering, cloud infrastructure, APIs, and integration.
 
 The project uses Next.js, TypeScript, Tailwind CSS, and Framer Motion. Content lives in `src/content/site-content.ts`, with WhatsApp and email stored in `src/content/contact-config.ts` so English, Arabic, navigation, and contact details can be edited from one place.
 

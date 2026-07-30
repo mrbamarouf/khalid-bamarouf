@@ -27,7 +27,7 @@ import styles from "./mobile-experience.module.css";
 const logoPath = "/brand/khalid-bamarouf-logo-transparent.png";
 const studioFooterMarkPath = "/brand/bamarouf-studio-footer.png";
 const studioSymbolPath = "/brand/bamarouf-studio-symbol.png";
-const brandName = "Khalid Bamarouf";
+const brandName = "Khaled Bamarouf";
 const arabicDigits = ["٠", "١", "٢", "٣", "٤", "٥", "٦", "٧", "٨", "٩"];
 const easeOut = [0.16, 1, 0.3, 1] as [number, number, number, number];
 
