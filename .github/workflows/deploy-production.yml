@@ -27,6 +27,11 @@ jobs:
           package-manager-cache: false
       - name: Install Vercel CLI
         run: npm install --global vercel@59.11.7
+      # Next 16.2.10 Turbopack fails to resolve the Google Font queries.
+      - name: Use Webpack for this deployment only
+        run: |
+          jq '.buildCommand = "npm run build -- --webpack"' vercel.json > "$RUNNER_TEMP/vercel.json"
+          mv "$RUNNER_TEMP/vercel.json" vercel.json
       - name: Deploy to Bamarouf Group
         env:
           VERCEL_ORG_ID: team_L2VpU2aBMbtuIlZ8sU998AAX
