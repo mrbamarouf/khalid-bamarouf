@@ -1,0 +1,39 @@
+name: Deploy production
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.repository == 'mrbamarouf/khalid-bamarouf' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Install Vercel CLI
+        run: npm install --global vercel@59.11.7
+      - name: Deploy to Bamarouf Group
+        env:
+          VERCEL_ORG_ID: team_L2VpU2aBMbtuIlZ8sU998AAX
+          VERCEL_PROJECT_ID: prj_HeVaN6I2nnyJSXoPZ4L67bX8qLnw
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          test -n "$VERCEL_TOKEN"
+          vercel deploy --prod --yes --scope bamarouf-group --archive=tgz --meta "sourceCommit=$GITHUB_SHA"
+      - name: Check production
+        run: curl --fail --silent --show-error --location --max-time 30 --retry 3 --output /dev/null https://khaledbamarouf.com/
